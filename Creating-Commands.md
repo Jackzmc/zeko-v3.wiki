@@ -18,13 +18,13 @@ export default class extends Command {
 	}
 
 	help() {
-        return {
-            name: ['ping'], //Can be a string, or array of aliases (first one is main name)
-            description: 'Show bot latency', //Description of the command
-            usage: 'ping', //How to use the command, what arguments
-            flags: {} //Used to help display what flags the command accepts
+            return {
+                name: ['ping'], //Can be a string, or array of aliases (first one is main name)
+                description: 'Show bot latency', //Description of the command
+                usage: 'ping', //How to use the command, what arguments
+                flags: {} //Used to help display what flags the command accepts
+            }
         }
-    }
 }
 ```
 

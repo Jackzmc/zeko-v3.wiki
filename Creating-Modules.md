@@ -3,7 +3,7 @@ Modules are used for any function that you wish to run not as a command or event
 # Syntax
 ```js
 import Module from '../src/types/Module.js'
-export default class extends Event {
+export default class extends Module {
     //Is ran on initalization. 
     constructor(client, logger) {
         super(client, logger);

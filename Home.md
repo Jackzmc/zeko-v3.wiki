@@ -9,3 +9,6 @@
 
 # Configuration
 The configuration guide can be [viewed here](Configuration) for settings you can change.
+
+# JSDocs
+[View the JSDoc documentation here](https://jackzmc.github.io/zeko-v3/)

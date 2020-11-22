@@ -4,12 +4,11 @@ Custom events can be ran before core events (if there are any) and after core ev
 ```js
 import Event from '../src/types/Event.js'
 export default class extends Event {
-    before() {
-        return new Promise((resolve,reject) => {
-            resolve(false)
-        })
+    async before() {
+        return false;
     }
     after() {
+
     }
 }
 ```

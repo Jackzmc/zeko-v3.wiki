@@ -12,7 +12,7 @@ export default class extends Module {
     }
 
     //Will be ran on module reload or bot exit. optional.
-    exit() {
+    exit(waitable: boolean) {
 
     }
 }

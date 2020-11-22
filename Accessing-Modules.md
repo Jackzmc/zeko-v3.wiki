@@ -13,8 +13,8 @@ export default class extends Command {
     constructor(client, logger) {
         super(client, logger);
         //via client.managers
-        const queueModule = client.managers.ModuleManager.getCustomModule('queue')
+        const queueModule = client.managers.ModuleManager.getCustomModule('queue', true)
 
         //via ModuleManager.getInstance()
-        const queueModule = ModuleManager.getInstance().getCustomModule("queue")
+        const queueModule = ModuleManager.getInstance().getCustomModule("queue", true)
 ```

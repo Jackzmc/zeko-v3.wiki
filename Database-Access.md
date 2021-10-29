@@ -1,11 +1,11 @@
-Zeko also comes with support to connect with a rethinkdb database.
+Zeko also comes with support to connect with multiple different database types
 
-WIP: Currently src/Database.js has a constructor of (client, logger) and returns direct rethinkdbdash pool (r)
+Currently src/managers/database/Database.js
 
 ## Extra Information
 
-### DataManager
-DataManager has a static field:
+### Database
+Database has a static field:
 ```js
 getDataDirectory(subDirName, autoCreate);
 ```

@@ -11,6 +11,11 @@ export default class extends Module {
         super(client, logger);
     }
 
+    // Called when the bot is completely ready, everything is loaded & registered
+    async ready() {
+
+    }
+
     //Will be ran on module reload or bot exit. optional.
     exit(waitable: boolean) {
 

@@ -3,10 +3,20 @@ Custom events can be ran before core events (if there are any) and after core ev
 # Syntax
 ```js
 import Event from '../src/types/Event.js'
+
+// Export any additional intents this event requires to run. Merged with all other, including env-added intents
+export const INTENTS = Intents.FLAGS.GUILD_MESSAGES | Intents.FLAGS.DIRECT_MESSAGES
+
 export default class extends Event {
+    // Called when the bot is completely ready, everything is loaded & registered
+    async ready() {
+
+    }
+
     async before() {
         return false;
     }
+
     after() {
 
     }
